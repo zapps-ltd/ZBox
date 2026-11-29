@@ -1,14 +1,14 @@
 # ZBox
 
-Snappy, secure, accessible email client for Windows.
+Snappy, secure email client for Windows, made for everyone, screen reader users included.
 
-**Release candidate RC26.11.16. Windows only.** The last testing
+**Release candidate RC26.11.29. Windows only.** The last testing
 build before the stable release. It is close to finished, and your
 reports help us get the last details right.
 
-ZBox is a snappy, secure and fully accessible email client, made by
+ZBox is a snappy, secure email client for everyone, made by
 ZAPPS SOFTWARE LTD (development team: Harith and Mesar).
-We made it to give everyone, blind and low-vision users included, a
+We made it to give everyone, screen reader and low-vision users included, a
 real, feature-packed alternative to the bloated and sluggish email
 programs out there. Accessibility is built in from the start, not
 added later: no decorative clutter, every control named, every
@@ -54,7 +54,8 @@ What you get, in short:
 12. [Privacy policy](#privacy-policy)
 13. [Reporting a bug](#reporting-a-bug)
 14. [Licence](#licence)
-15. [Credits and third-party components](#credits-and-third-party-components)
+15. [Logo and icons](#logo-and-icons)
+16. [Credits and third-party components](#credits-and-third-party-components)
 
 ## Getting it
 
@@ -70,7 +71,7 @@ behind if you delete the folder.
 
 ## What's new
 
-In this version, the release candidate RC26.11.16:
+In this version, the release candidate RC26.11.29:
 
 1. Private mode is now Private No-Trace, set for a portable copy made
    with Tools, Portable Private Pro Features (trial testing). That tab
@@ -180,7 +181,7 @@ In this version, the release candidate RC26.11.16:
 28. Pro features in this release candidate: everyone already using
     ZBox with an account by 1 December 2026 keeps the Pro features for
     good in the stable release. A copy first used later gets a 15-day
-    trial. On 1 January 2027 this release candidate turns its Pro
+    trial. On 1 February 2027 this release candidate turns its Pro
     features off for everyone, so please move to the stable release
     by then; nothing you have is lost. See Pro features and licenses
     below.
@@ -191,6 +192,19 @@ In this version, the release candidate RC26.11.16:
 30. The privacy policy now covers the GitHub update check, the
     Installation ID and the optional online Pro activation.
 31. All of this in every interface language, and in the user guide.
+32. Address book (Ctrl+Shift+B): select several contacts at once, as
+    in File Explorer. Shift with the arrow keys, Home, End, Page Up or
+    Page Down selects a range; Ctrl with the arrow keys moves without
+    selecting, and Ctrl+Space selects or unselects; Ctrl+A selects all.
+    A context menu (Applications key, Shift+F10 or right-click) has New
+    Contact, Edit, Write Message, Copy Email Address, Select or
+    Unselect, Select All, Unselect All and Delete. The Delete key
+    deletes the selected contacts, asking once. Ctrl+U says the email
+    address of the contact under the cursor; Ctrl+Shift+U says and
+    copies it, or every selected address. Write Message opens a new
+    message to the chosen contacts. Manage Members adds or removes
+    several contacts at once. These new texts are in English in the
+    other interface languages for now.
 
 <details>
 <summary>Earlier: testing beta 26.10.11</summary>
@@ -292,8 +306,9 @@ In this version, the release candidate RC26.11.16:
 
 ### Accessibility
 
-- Accessible from the start for everyone who uses it, blind and
-  low-vision users included. Tested with NVDA and JAWS.
+- Made for everyone from the start, screen reader and low-vision
+  users included: keyboard, mouse or touch screen. Tested with NVDA
+  and JAWS.
 - Announcements go through your own screen reader, on by default
   while one is running, with one switch for all speech.
 - Information-only messages are short notices that never take focus.
@@ -538,7 +553,7 @@ If you were already using ZBox with an account by 1 December 2026,
 you keep the Pro features for good: just move to the stable release
 when it comes out. A copy first used after that gets a 15-day trial.
 This release candidate turns its Pro features off for everyone on
-1 January 2027, to make sure everybody moves to the stable release,
+1 February 2027, to make sure everybody moves to the stable release,
 and nothing you have is lost on the way.
 
 Paid Pro licenses are on their way, for one month, three months, six
@@ -821,6 +836,9 @@ Development team: Harith and Mesar.
 
 Software: ZBox
 
+The ZAPPS name, the ZAPPS Z logo and the ZBox icon are owned by ZAPPS
+SOFTWARE LTD. Copyright 2026 ZAPPS SOFTWARE LTD, all rights reserved.
+
 ### 1. Grant of personal license
 
 Permission is hereby granted to individuals to download, install, and use
@@ -945,6 +963,11 @@ Copies of those versions already obtained remain governed by those earlier
 terms, which never permitted redistribution or forks. Starting with the
 version that carries this text, ZBox is closed source: new versions are
 published as official builds only, and this license applies to them.
+
+## Logo and icons
+
+The ZAPPS name, the ZAPPS Z logo and the ZBox icon are owned by ZAPPS
+SOFTWARE LTD. Copyright 2026 ZAPPS SOFTWARE LTD, all rights reserved.
 
 ## Credits and third-party components
 

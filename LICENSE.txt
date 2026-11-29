@@ -3,6 +3,9 @@ Development team: Harith and Mesar.
 
 Software: ZBox
 
+The ZAPPS name, the ZAPPS Z logo and the ZBox icon are owned by ZAPPS
+SOFTWARE LTD. Copyright 2026 ZAPPS SOFTWARE LTD, all rights reserved.
+
 1. GRANT OF PERSONAL LICENSE
 Permission is hereby granted to individuals to download, install, and use
 official builds of this software ("ZBox") published by the copyright
